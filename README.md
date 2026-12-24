@@ -10,6 +10,7 @@ Fokus pada privasi pengguna dan arsitektur Zero-Knowledge.
 
 [Profile Views](https://komarev.com/ghpvc/?username=ajensakay&color=22c55e&style=flat-square)
 [GitHub Followers](https://img.shields.io/github/followers/ajensakay?style=flat-square&color=0ea5e9&label=Followers)
+[GitHub Stars](https://img.shields.io/github/stars/ajensakay?style=flat-square&color=f59e0b&label=Stars)
 
 </div>
 
@@ -21,15 +22,18 @@ Fokus pada privasi pengguna dan arsitektur Zero-Knowledge.
 - 🛡️ Fokus utama saya: privasi, Zero-Knowledge architecture, dan offline-first apps
 - 📱 Saya mengembangkan aplikasi Android dari web app menggunakan Capacitor
 - 🌐 Saya membangun web app modern dengan React, TypeScript, dan Vite
-- 🔑 Saya tertarik pada Web Crypto API, AES-256-GCM, PBKDF2, dan TOTP
+- 🔑 Saya menggunakan Web Crypto API, AES-256-GCM, PBKDF2, dan TOTP
 - 🇮🇩 Berbasis di Indonesia
+- 🌱 Sedang mendalami keamanan aplikasi mobile dan kriptografi terapan
 - 📫 Terbuka untuk kolaborasi proyek open-source
 
 ## Sedang Saya Kerjakan
 
 - 🔐 **SandiKu Vault** — Aplikasi penyimpanan sandi offline-first
-- 📱 Build aplikasi Android melalui GitHub Actions
-- 🛡️ Sistem backup terenkripsi dan auto-lock untuk aplikasi vault
+- 🔑 **Password Generator** — Pembuat password kuat yang aman
+- 📱 **TOTP Authenticator** — Kode 2FA offline
+- 📝 **Secure Notes** — Catatan rahasia terenkripsi
+- 🤖 Build aplikasi Android otomatis melalui GitHub Actions
 
 ---
 
@@ -60,31 +64,38 @@ Fokus pada privasi pengguna dan arsitektur Zero-Knowledge.
 [Web Crypto API](https://img.shields.io/badge/Web_Crypto_API-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)
 [AES-256-GCM](https://img.shields.io/badge/AES--256--GCM-22C55E?style=for-the-badge)
 [PBKDF2](https://img.shields.io/badge/PBKDF2-0EA5E9?style=for-the-badge)
-[TOTP](https://img.shields.io/badge/TOTP_RFC_6238-7C3AED?style=for-the-badge)
+[TOTP RFC 6238](https://img.shields.io/badge/TOTP_RFC_6238-7C3AED?style=for-the-badge)
+[Zero-Knowledge](https://img.shields.io/badge/Zero--Knowledge-0F172A?style=for-the-badge)
+
+---
+
+## Repository Saya
+
+| Repository | Deskripsi | Teknologi |
+| --- | --- | --- |
+| 🔐 sandiku-vault | Password vault offline Zero-Knowledge | React, TypeScript, Capacitor |
+| 🔑 password-generator | Generator password kuat dan aman | TypeScript, Web Crypto |
+| 📱 totp-authenticator | Authenticator 2FA offline | TypeScript, HMAC-SHA1 |
+| 📝 secure-notes | Catatan rahasia terenkripsi | React, AES-256-GCM |
 
 ---
 
 ## Proyek Unggulan
 
 ### 🔐 SandiKu Vault
-
 Aplikasi penyimpanan sandi offline-first dengan arsitektur Zero-Knowledge.
-Master Password tidak pernah dikirim ke server. Semua enkripsi dan dekripsi dilakukan langsung di perangkat pengguna.
+Master Password tidak pernah dikirim ke server. Semua enkripsi dilakukan di perangkat pengguna.
 
-**Fitur Utama:**
-- Enkripsi vault menggunakan AES-256-GCM
-- Derivasi kunci menggunakan PBKDF2 SHA-256, 600.000 iterasi
-- Login 2 lapis: Master Password + TOTP Authenticator offline
-- Recovery Key untuk pemulihan vault
-- Generator password kuat 24 karakter
-- Deteksi password lemah dan password yang dipakai berulang
-- Backup dan restore file terenkripsi `.vault`
-- Auto-lock berdasarkan waktu tidak aktif
-- Audit log aktivitas vault
-- Clipboard otomatis dibersihkan setelah 30 detik
-- Bekerja 100% offline, tanpa server
+**Fitur:** AES-256-GCM, PBKDF2 600.000 iterasi, TOTP offline, Recovery Key, backup `.vault`, auto-lock, audit log, generator password, deteksi password lemah.
 
-**Teknologi:** `React` `TypeScript` `Web Crypto API` `Capacitor` `Android` `GitHub Actions`
+### 🔑 Password Generator
+Membuat password acak yang kuat menggunakan `crypto.getRandomValues`, bukan `Math.random`.
+
+### 📱 TOTP Authenticator
+Membuat kode 2FA 6 digit secara offline menggunakan standar RFC 6238.
+
+### 📝 Secure Notes
+Catatan pribadi yang dienkripsi di perangkat sebelum disimpan.
 
 ---
 
@@ -93,10 +104,12 @@ Master Password tidak pernah dikirim ke server. Semua enkripsi dan dekripsi dila
 - Zero-Knowledge Architecture
 - Client-Side Encryption
 - Secure Local Storage
-- Password-Based Key Derivation
+- Password-Based Key Derivation (PBKDF2)
 - Two-Factor Authentication (TOTP)
 - Secure Backup & Recovery
 - Offline-First Application Design
+- Secure Clipboard Handling
+- Auto-Lock & Session Protection
 
 ---
 
@@ -110,14 +123,17 @@ Master Password tidak pernah dikirim ke server. Semua enkripsi dan dekripsi dila
 
 [GitHub Streak](https://streak-stats.demolab.com?user=ajensakay&theme=tokyonight&hide_border=true)
 
+[Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ajensakay&theme=tokyo-night&hide_border=true)
+
 </div>
 
 ---
 
-## Tujuan Saya
+## Prinsip Saya
 
-Membangun aplikasi yang menghormati privasi pengguna.
-Data pengguna harus tetap menjadi milik pengguna, terenkripsi, dan tidak bergantung pada server.
+> Data pengguna adalah milik pengguna.
+> Aplikasi yang baik tidak perlu tahu password penggunanya.
+> Keamanan bukan fitur tambahan, keamanan adalah fondasi.
 
 <div align="center">
 
